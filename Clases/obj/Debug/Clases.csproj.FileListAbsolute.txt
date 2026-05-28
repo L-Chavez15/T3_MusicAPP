@@ -1,0 +1,6 @@
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Clases\bin\Debug\Clases.dll
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Clases\bin\Debug\Clases.pdb
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Clases\obj\Debug\Clases.dll
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Clases\obj\Debug\Clases.pdb

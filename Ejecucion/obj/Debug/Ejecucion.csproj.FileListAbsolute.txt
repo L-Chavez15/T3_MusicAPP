@@ -1,0 +1,16 @@
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\bin\Debug\Ejecucion.exe.config
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\bin\Debug\Ejecucion.exe
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\bin\Debug\Ejecucion.pdb
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\bin\Debug\Clases.dll
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\bin\Debug\Clases.pdb
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.csproj.AssemblyReference.cache
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.Form1.resources
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.Properties.Resources.resources
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.csproj.GenerateResource.cache
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.csproj.CoreCompileInputs.cache
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.csproj.Up2Date
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.exe
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.pdb
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Interop.MediaPlayer.dll
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Interop.WMPLib.dll
+C:\Users\leoch\OneDrive\Escritorio\Nueva carpeta\Reproductor_Musical\Ejecucion\obj\Debug\Ejecucion.csproj.ResolveComReference.cache
